@@ -1,7 +1,7 @@
 <h1 align="center">Emre Çağrı Sabancı</h1>
 
 <p align="center">
-  Fullstack Developer · Ankara, Turkey
+  Software Developer · Ankara, Turkey
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-Five years of building for the web, most of it in TypeScript. I work across the stack, but the frontend is where I am sharpest.
+Six years of building for the web, most of it in TypeScript. I work across the stack, but the frontend is where I am sharpest.
 
 ### Tech
 
